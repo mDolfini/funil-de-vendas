@@ -1,0 +1,306 @@
+[
+  {
+    "nome": "Geração de Demanda",
+    "descricao": "Fase inicial do funil focada em atrair e capturar a atenção de potenciais clientes através de marketing de conteúdo, anúncios e SEO.",
+    "data_criacao": "2007",
+    "link": "https://www.exemplo.com/geracao-demanda-topo-funil",
+    "tags": [
+      "topo_funil",
+      "prospecção",
+      "marketing",
+      "atração",
+      "leads",
+      "primeira etapa"
+    ]
+  },
+  {
+    "nome": "Qualificação de Leads",
+    "descricao": "Processo de avaliar se um lead tem o perfil, a necessidade e o poder de compra para se tornar um cliente lucrativo (ex: uso do framework BANT).",
+    "data_criacao": "2010",
+    "link": "https://www.exemplo.com/qualificacao-bant-framework",
+    "tags": [
+      "meio funil",
+      "pré vendas",
+      "filtragem",
+      "eficiência"
+    ]
+  },
+  {
+    "nome": "Desenvolvimento da Solução",
+    "descricao": "Etapa onde o vendedor apresenta o produto ou serviço, customizando a oferta para resolver as dores específicas do prospecto qualificado.",
+    "data_criacao": "2005",
+    "link": "https://www.exemplo.com/apresentacao-personalizada",
+    "tags": [
+      "proposta",
+      "demonstração",
+      "solução",
+      "engajamento"
+    ]
+  },
+  {
+    "nome": "Comprometimento e Fechamento",
+    "descricao": "Momento crucial de negociação final, gestão de objeções e obtenção da assinatura do contrato ou da confirmação de compra pelo cliente.",
+    "data_criacao": "1998",
+    "link": "https://www.exemplo.com/tecnicas-de-fechamento",
+    "tags": [
+      "fechamento",
+      "negociação",
+      "conversão",
+      "win"
+    ]
+  },
+  {
+    "nome": "Sucesso do Cliente (Customer Success)",
+    "descricao": "Fase pós-venda focada em garantir que o cliente atinja o resultado esperado com a solução, promovendo retenção e expansão.",
+    "data_criacao": "2011",
+    "link": "https://www.exemplo.com/estrategias-customer-success",
+    "tags": [
+      "pós_venda",
+      "retenção",
+      "expansão",
+      "relacionamento"
+    ]
+  },
+  {
+    "nome": "Custo de Aquisição de Cliente (CAC)",
+    "descricao": "Métrica que calcula o valor total investido em marketing e vendas dividido pelo número de novos clientes adquiridos em um período.",
+    "data_criacao": "2004",
+    "link": "https://www.exemplo.com/calculo-cac-e-ltv",
+    "tags": [
+      "métrica",
+      "custos",
+      "eficiência",
+      "financeiro"
+    ]
+  },
+  {
+    "nome": "Valor do Ciclo de Vida (LTV)",
+    "descricao": "Previsão da receita líquida total que uma empresa pode esperar de um único cliente durante todo o relacionamento comercial.",
+    "data_criacao": "1995",
+    "link": "https://www.exemplo.com/ltv-maximizacao",
+    "tags": [
+      "métrica",
+      "receita",
+      "retenção",
+      "previsão",
+      "valor"
+    ]
+  },
+  {
+    "nome": "Taxa de Progresso no Funil",
+    "descricao": "Percentual de leads que avançam de uma etapa do funil para a próxima. Essencial para identificar gargalos.",
+    "data_criacao": "2008",
+    "link": "https://www.exemplo.com/taxas-conversao-funil",
+    "tags": [
+      "métrica",
+      "conversão",
+      "otimização",
+      "desempenho"
+    ]
+  },
+  {
+    "nome": "Duração do Ciclo de Vendas",
+    "descricao": "Tempo médio que leva para um prospecto ir da primeira interação até o fechamento da venda.",
+    "data_criacao": "1999",
+    "link": "https://www.exemplo.com/reducao-ciclo-vendas",
+    "tags": [
+      "métrica",
+      "tempo",
+      "eficiência",
+      "pipeline"
+    ]
+  },
+  {
+    "nome": "Velocidade do Pipeline",
+    "descricao": "Métrica que mede a rapidez com que os negócios estão se movendo através do pipeline, geralmente calculada pelo valor total, taxa de ganho e tempo.",
+    "data_criacao": "2015",
+    "link": "https://www.exemplo.com/pipeline-velocity-guide",
+    "tags": [
+      "métrica",
+      "fluxo_de_caixa",
+      "pipeline",
+      "previsão"
+    ]
+  },
+  {
+    "nome": "SPIN Selling",
+    "descricao": "Metodologia de vendas baseada em fazer quatro tipos de perguntas: Situação, Problema, Implicação e Necessidade de Solução.",
+    "data_criacao": "1988",
+    "link": "https://www.exemplo.com/metodologia-spin-selling",
+    "tags": [
+      "técnica",
+      "qualificação",
+      "descoberta",
+      "perguntas"
+    ]
+  },
+  {
+    "nome": "Modelo Challenger Sale",
+    "descricao": "Abordagem que categoriza vendedores e sugere que o 'Challenger' (desafiador) é o perfil mais eficaz por reeducar o cliente.",
+    "data_criacao": "2011",
+    "link": "https://www.exemplo.com/challenger-sale-insights",
+    "tags": [
+      "metodologia",
+      "treinamento",
+      "venda_complexa",
+      "estratégia"
+    ]
+  },
+  {
+    "nome": "Marketing Baseado em Contas (ABM)",
+    "descricao": "Estratégia onde Marketing e Vendas miram em contas de alto valor específicas, tratando cada conta como um mercado único.",
+    "data_criacao": "2014",
+    "link": "https://www.exemplo.com/account-based-marketing-guia",
+    "tags": [
+      "prospecção",
+      "b2b",
+      "estratégia",
+      "alinhamento_sv"
+    ]
+  },
+  {
+    "nome": "Cold Calling 2.0",
+    "descricao": "Técnica de prospecção focada em usar e-mail e mídias sociais para se conectar com tomadores de decisão, delegando a ligação inicial a um SDR/BDR.",
+    "data_criacao": "2009",
+    "link": "https://www.exemplo.com/cold-calling-20-moderna",
+    "tags": [
+      "prospecção",
+      "abordagem",
+      "sdr",
+      "tecnologia"
+    ]
+  },
+  {
+    "nome": "Estrutura BANT",
+    "descricao": "Ferramenta de qualificação que verifica o Orçamento (Budget), Autoridade, Necessidade e Prazo (Timeline) do prospecto.",
+    "data_criacao": "1970",
+    "link": "https://www.exemplo.com/qualificacao-bant-ibm",
+    "tags": [
+      "qualificação",
+      "ferramenta",
+      "meio_funil",
+      "critérios"
+    ]
+  },
+  {
+    "nome": "Sistema de Pontuação de Leads (Lead Scoring)",
+    "descricao": "Metodologia que atribui pontos aos leads com base em suas características demográficas e ações de engajamento, priorizando quem tem maior potencial.",
+    "data_criacao": "2006",
+    "link": "https://www.exemplo.com/lead-scoring-automacao",
+    "tags": [
+      "automação",
+      "priorização",
+      "marketing",
+      "eficiência"
+    ]
+  },
+  {
+    "nome": "Perfil de Cliente Ideal (ICP)",
+    "descricao": "Descrição detalhada da empresa (não da pessoa) que mais se beneficia do seu produto e que oferece o maior LTV.",
+    "data_criacao": "2013",
+    "link": "https://www.exemplo.com/definicao-icp",
+    "tags": [
+      "estratégia",
+      "segmentação",
+      "prospecção",
+      "foco"
+    ]
+  },
+  {
+    "nome": "Lead Qualificado pelo Marketing (MQL)",
+    "descricao": "Lead que demonstrou engajamento (download de eBook, webinar) e cumpre critérios básicos para ser nutrido antes de passar para Vendas.",
+    "data_criacao": "2009",
+    "link": "https://www.exemplo.com/mql-sql-diferencas",
+    "tags": [
+      "qualificação",
+      "marketing",
+      "transição",
+      "topo_funil"
+    ]
+  },
+  {
+    "nome": "Lead Qualificado por Vendas (SQL)",
+    "descricao": "Lead que passou pela qualificação inicial com um SDR/BDR e é considerado pronto para uma negociação com um closer.",
+    "data_criacao": "2011",
+    "link": "https://www.exemplo.com/mql-sql-alinhamento",
+    "tags": [
+      "qualificação",
+      "vendas",
+      "meio_funil",
+      "priorização"
+    ]
+  },
+  {
+    "nome": "Automação de Vendas",
+    "descricao": "Uso de software e tecnologia para automatizar tarefas repetitivas do processo de vendas, como envio de e-mails de acompanhamento e registro de dados.",
+    "data_criacao": "2016",
+    "link": "https://www.exemplo.com/ferramentas-automacao-vendas",
+    "tags": [
+      "ferramenta",
+      "eficiência",
+      "produtividade",
+      "crm"
+    ]
+  },
+  {
+    "nome": "Análise de Pipeline",
+    "descricao": "Revisão regular e estruturada das oportunidades de vendas ativas, avaliando saúde, riscos e a probabilidade de fechamento.",
+    "data_criacao": "2000",
+    "link": "https://www.exemplo.com/analise-pipeline-saudavel",
+    "tags": [
+      "gestão",
+      "pipeline",
+      "forecast",
+      "revisão"
+    ]
+  },
+  {
+    "nome": "Previsão de Vendas (Sales Forecasting)",
+    "descricao": "Estimativa da receita futura em um período específico, baseada em dados históricos, taxas de conversão e estágio do funil das oportunidades ativas.",
+    "data_criacao": "1990",
+    "link": "https://www.exemplo.com/acuracia-sales-forecasting",
+    "tags": [
+      "métrica",
+      "gestão",
+      "planejamento",
+      "receita"
+    ]
+  },
+  {
+    "nome": "Upsell e Cross-sell",
+    "descricao": "Estratégias pós-venda que buscam aumentar o valor do contrato, vendendo upgrades (upsell) ou produtos complementares (cross-sell).",
+    "data_criacao": "2003",
+    "link": "https://www.exemplo.com/estrategias-upsell-cross-sell",
+    "tags": [
+      "expansão",
+      "receita",
+      "pós_venda",
+      "relacionamento"
+    ]
+  },
+  {
+    "nome": "Gestão de Objeções",
+    "descricao": "Técnica focada em identificar, entender e responder às dúvidas, medos ou resistências do prospecto de forma eficaz para manter o negócio em movimento.",
+    "data_criacao": "1985",
+    "link": "https://www.exemplo.com/tecnicas-gestao-objecoes",
+    "tags": [
+      "negociação",
+      "fechamento",
+      "técnica",
+      "habilidade"
+    ]
+  },
+  {
+    "nome": "Funil em Ampulheta",
+    "descricao": "Modelo que estende o funil de vendas tradicional, adicionando as etapas de Sucesso e Expansão após o Fechamento, focando em LTV.",
+    "data_criacao": "2018",
+    "link": "https://www.exemplo.com/funil-ampulheta-moderno",
+    "tags": [
+      "modelo",
+      "pós_venda",
+      "expansão",
+      "ltv",
+      "estratégia"
+    ]
+  }
+]
